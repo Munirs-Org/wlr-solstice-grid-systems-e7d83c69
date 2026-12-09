@@ -1,0 +1,302 @@
+{
+  "id": "11698208-0963-472d-8f02-493392c1de72",
+  "title": "Whole Home Battery Storage",
+  "slug": "whole-home-battery-storage",
+  "primaryKeyword": "whole-home battery storage",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book Your Whole-Home Battery Storage Assessment",
+      "buttonLink": "/contact?service=Whole%20Home%20Battery%20Storage",
+      "buttonText": "Book a Site Assessment",
+      "description": "Get a load-profile analysis and side-by-side system configurations with real payback numbers for your home in Austin, West Lake Hills, Round Rock, or Cedar Park."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. With sufficient capacity and a whole-home transfer switch, the system can run your full home including HVAC. Most clients choose smart load management to extend runtime by prioritizing critical circuits automatically.",
+        "question": "Can whole-home battery storage power my entire house during an outage?"
+      },
+      {
+        "answer": "No. Batteries can charge from the grid at off-peak rates and still qualify for the 30% federal tax credit. However, pairing storage with solar maximizes savings and outage autonomy.",
+        "question": "Do I need solar panels to install battery storage?"
+      },
+      {
+        "answer": "Most installations complete in one to two days on-site. Permitting and utility interconnection typically add two to six weeks depending on your jurisdiction in Austin, West Lake Hills, Round Rock, or Cedar Park.",
+        "question": "How long does installation take in the Austin area?",
+        "description": ""
+      },
+      {
+        "answer": "We specify lithium iron phosphate (LFP) modules, which offer 6,000+ cycle lifespans, no cobalt, and superior thermal stability compared to older lithium-ion chemistries.",
+        "question": "What battery chemistry do you install?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Whole%20Home%20Battery%20Storage",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Whole Home Battery Storage",
+      "subheadline": "Whole-home battery storage engineered for modern Texas homes. Keep every circuit powered through outages, peak rates, and grid events with lithium systems built to your architecture."
+    },
+    "slots": {
+      "internal_links": "Explore our full range of services, book through our contact page, or visit dedicated local pages for whole-home battery storage in Austin, West Lake Hills, Round Rock, and Cedar Park. Commercial property owners can review our commercial microgrid solutions."
+    },
+    "excerpt": "Whole-home battery storage engineered for modern Texas homes. Keep every circuit powered through outages, peak rates, and grid events with lithium systems built",
+    "process": {
+      "steps": [
+        {
+          "title": "Book a Site Assessment",
+          "stepNumber": 1,
+          "description": "We audit your electrical panel, consumption history, and backup priorities on-site, then model battery configurations against your actual load profile."
+        },
+        {
+          "title": "Engineering & Permitting",
+          "stepNumber": 2,
+          "description": "Our team produces single-line diagrams, secures permits with your local jurisdiction, and files utility interconnection paperwork on your behalf."
+        },
+        {
+          "title": "Installation & Commissioning",
+          "stepNumber": 3,
+          "description": "Certified installers mount, wire, and commission your battery system, then verify transfer switching, monitoring, and dispatch behavior before handoff."
+        }
+      ],
+      "headline": "From Assessment to Energized Storage in Four Steps"
+    },
+    "features": [
+      {
+        "title": "Architectural Integration",
+        "description": "Battery enclosures and conduit routing are placed to complement your home's design, with indoor, garage, and exterior mounting options matched to your architecture."
+      },
+      {
+        "title": "Whole-Home Automatic Transfer",
+        "description": "Sub-20-millisecond switching keeps your entire home powered through outages with no manual action, no generator fuel, and no interruption to sensitive electronics."
+      },
+      {
+        "title": "EV Microgrid Ready",
+        "description": "Systems are engineered to integrate with EV charging, enabling vehicle-to-home readiness and bidirectional expansion as microgrid technology matures."
+      }
+    ],
+    "overview": [
+      "Whole-home battery storage gives Austin-area homeowners true energy independence, capturing solar production during the day and dispatching it across evening peaks, grid outages, and rate spikes. Solstice Grid Systems designs lithium battery systems sized to your actual load profile, not generic templates, so critical circuits stay live and whole-home backup remains achievable.",
+      "Our methodology begins with a detailed electrical audit and consumption analysis across Austin, West Lake Hills, Round Rock, and Cedar Park properties. We model your hourly usage, identify backup load priorities, and specify battery capacity, inverter configuration, and transfer switching that delivers measurable outcomes: fewer outage minutes, lower utility bills, and faster payback.",
+      "Every installation follows verified standards for permitting, interconnection, and code compliance, managed end to end by our dedicated client care team. Whether paired with a custom architectural solar array or installed as a standalone storage retrofit, your system arrives documented, monitored, and warrantied for long-term performance."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical critical-load backup runtime",
+            "value": "10+ hrs"
+          },
+          {
+            "label": "Automatic transfer to battery power",
+            "value": "<20ms"
+          }
+        ],
+        "bullets": [
+          "Evening peak rates in Austin can exceed midday solar export value by 3x or more",
+          "Outage-prone summer months make automatic backup switching essential",
+          "Standalone batteries qualify for the federal storage tax credit even without solar"
+        ],
+        "eyebrow": "Context & Problem",
+        "heading": "Why Whole-Home Battery Storage Matters in Central Texas",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Central Texas homeowners face a grid that delivers both extreme summer demand and unpredictable outage events. Time-of-use pricing pushes evening rates to their highest exactly when solar production ends, and grid instability across the ERCOT region means whole-home battery storage has shifted from luxury to practical infrastructure for modern properties.",
+          "Without storage, solar-only homes export excess power at wholesale rates and buy it back at premium evening prices. A properly sized lithium battery system flips that equation, storing midday surplus and discharging it when it matters most, while providing seamless backup the moment the grid drops."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Single Module",
+              "13.5 kWh",
+              "Essential circuits",
+              "Fridge, lights, network, outlets"
+            ],
+            [
+              "Dual Stack",
+              "27 kWh",
+              "Whole-evening offset",
+              "Critical loads plus HVAC"
+            ],
+            [
+              "Whole-Home Array",
+              "40.5+ kWh",
+              "Multi-day autonomy",
+              "Full home including EV charging"
+            ]
+          ],
+          "headers": [
+            "Configuration",
+            "Capacity",
+            "Best For",
+            "Backup Coverage"
+          ]
+        },
+        "bullets": [
+          "LFP chemistry rated for 6,000+ cycles with no thermal runaway risk",
+          "Stackable capacity from 13.5 kWh to whole-home multi-day backup",
+          "Storm Watch-style grid charging pre-charges batteries ahead of severe weather",
+          "Full permitting and utility interconnection managed by our team"
+        ],
+        "eyebrow": "Technical Scope",
+        "heading": "System Architecture and Installation Execution",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our whole-home battery storage deployments pair premium lithium iron phosphate (LFP) battery modules with hybrid inverters rated for full whole-home transfer. We engineer load management so HVAC, well pumps, and EV chargers sequence intelligently during outages, extending runtime without oversizing the battery bank.",
+          "Installation scope includes structural mounting, conduit routing matched to your home's architecture, utility interconnection paperwork, and permitting handled across Austin, West Lake Hills, Round Rock, and Cedar Park jurisdictions. Every system ships with app-based monitoring, so you can track state of charge, dispatch behavior, and savings in real time."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical annual bill savings",
+            "value": "$1,200–$2,400"
+          },
+          {
+            "label": "Federal tax credit on installed cost",
+            "value": "30%"
+          },
+          {
+            "label": "Battery performance warranty",
+            "value": "10 yrs"
+          }
+        ],
+        "bullets": [
+          "Federal 30% storage tax credit captured with full documentation",
+          "10-year lithium battery performance warranty standard",
+          "Real-time monitoring dashboard with outage event logging"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "Measurable Outcomes from Every Installation",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Clients across our service areas typically see 60 to 80 percent reductions in grid-drawn evening energy once their whole-home battery storage system is dispatching solar surplus. Combined with time-of-use optimization, annual savings commonly reach $1,200 to $2,400 for homes with existing solar arrays.",
+          "Beyond savings, deliverables include a documented single-line electrical diagram, permit closeout records, a 10-year battery performance warranty, and 24/7 remote monitoring through our client care portal. You receive a system that is auditable, warrantied, and optimized from day one."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Existing solar owners: prioritize capacity for evening arbitrage",
+          "No solar yet: design battery-ready architecture for future array integration",
+          "Outage resilience focus: add smart load panel for automatic circuit prioritization"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Choosing the Right Battery Storage Configuration",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "The right whole-home battery storage system depends on three variables: your consumption profile, whether solar exists or is planned, and which loads you consider non-negotiable during an outage. Homes with EV charging or well pumps need larger inverter capacity; homes optimizing purely for bill savings can prioritize capacity over surge rating.",
+          "Our site assessment models all three variables against local utility rate structures in Austin and surrounding communities, then presents side-by-side configurations with payback timelines. You make the decision with real numbers, not sales projections, and can explore our commercial microgrid options if you manage larger properties."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/cpt/e7e0eaf20d3c3849.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Whole Home Battery Storage in Austin",
+        "href": "/local-services/whole-home-battery-storage-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Battery Storage in West Lake Hills",
+        "href": "/local-services/whole-home-battery-storage-west-lake-hills",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Battery Storage in Round Rock",
+        "href": "/local-services/whole-home-battery-storage-round-rock",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Battery Storage in Cedar Park",
+        "href": "/local-services/whole-home-battery-storage-cedar-park",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/e7e0eaf20d3c3849.webp",
+  "seoMetadata": {
+    "h1": "Whole Home Battery Storage",
+    "firstH2": "Explore Whole Home Battery Storage",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-e7d83c69.vercel.app/services/whole-home-battery-storage",
+        "name": "Whole Home Battery Storage",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Explore whole-home battery storage with clear specifications, transparent pricing, and verified quality. Review full details and order or inquir...",
+        "serviceType": "whole-home battery storage"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Can whole-home battery storage power my entire house during an outage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. With sufficient capacity and a whole-home transfer switch, the system can run your full home including HVAC. Most clients choose smart load management to extend runtime by prioritizing critical circuits automatically.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need solar panels to install battery storage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. Batteries can charge from the grid at off-peak rates and still qualify for the 30% federal tax credit. However, pairing storage with solar maximizes savings and outage autonomy.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does installation take in the Austin area?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most installations complete in one to two days on-site. Permitting and utility interconnection typically add two to six weeks depending on your jurisdiction in Austin, West Lake Hills, Round Rock, or Cedar Park.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What battery chemistry do you install?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We specify lithium iron phosphate (LFP) modules, which offer 6,000+ cycle lifespans, no cobalt, and superior thermal stability compared to older lithium-ion chemistries.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-e7d83c69.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Explore whole-home battery storage with clear specifications, transparent pricing, and verified quality. Review full details and order or inquir..."
+      }
+    ],
+    "metaTitle": "Whole Home Battery Storage | Solstice Grid Systems |...",
+    "keywordDensity": 2.77,
+    "primaryKeyword": "whole-home battery storage",
+    "metaDescription": "Explore whole-home battery storage with clear specifications, transparent pricing, and verified quality. Review full details and order or inquir...",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T16:50:35.586Z"
+}

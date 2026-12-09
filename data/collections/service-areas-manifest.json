@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T16:55:31.458Z",
+  "posts": [
+    {
+      "id": "1f62f5c3-8f06-4a87-9272-a0f92e05e340",
+      "title": "Austin, TX",
+      "slug": "austin-tx",
+      "url": "/service-areas/austin-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar roof arrays and whole-home battery storage, engineered for Austin's modern homes and businesses.",
+      "featuredImageUrl": "/assets/cpt/4c73b3a255381d98.webp",
+      "updatedAt": "2026-12-09T16:51:46.507Z"
+    },
+    {
+      "id": "d744adb1-fca9-4a0b-8c38-4a1ceaee6165",
+      "title": "West Lake Hills",
+      "slug": "west-lake-hills",
+      "url": "/service-areas/west-lake-hills",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom solar roof arrays and whole-home battery storage engineered for West Lake Hills architecture.",
+      "featuredImageUrl": "/assets/cpt/8df11b8603f67581.webp",
+      "updatedAt": "2026-12-09T16:51:55.367Z"
+    },
+    {
+      "id": "5755cfa8-37aa-48b2-a34a-2da4172279c3",
+      "title": "Round Rock",
+      "slug": "round-rock",
+      "url": "/service-areas/round-rock",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Solstice Grid Systems designs custom architectural solar arrays and whole-home battery storage for Round Rock properties.",
+      "featuredImageUrl": "/assets/cpt/c3584479db917858.webp",
+      "updatedAt": "2026-12-09T16:51:50.834Z"
+    },
+    {
+      "id": "9d42135a-cfb2-424e-b9d1-6e89f611906e",
+      "title": "Cedar Park",
+      "slug": "cedar-park",
+      "url": "/service-areas/cedar-park",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar arrays engineered for Cedar Park homes and businesses.",
+      "featuredImageUrl": "/assets/cpt/bd5a38f190a1440f.webp",
+      "updatedAt": "2026-12-09T16:52:20.508Z"
+    }
+  ]
+}

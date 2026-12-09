@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "services",
+  "routePrefix": "/services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T16:55:31.457Z",
+  "posts": [
+    {
+      "id": "24404ad2-96a6-4b9f-a7f0-84cc3179b5c5",
+      "title": "Architectural Solar Arrays",
+      "slug": "architectural-solar-arrays",
+      "url": "/services/architectural-solar-arrays",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Solstice Grid Systems delivers specialized architectural solar arrays across Austin, TX, West Lake Hills, Round Rock, Cedar Park.",
+      "featuredImageUrl": "/assets/cpt/4f7b0c2e883ac037.webp",
+      "updatedAt": "2026-12-09T16:50:40.942Z"
+    },
+    {
+      "id": "11698208-0963-472d-8f02-493392c1de72",
+      "title": "Whole Home Battery Storage",
+      "slug": "whole-home-battery-storage",
+      "url": "/services/whole-home-battery-storage",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Whole-home battery storage engineered for modern Texas homes.",
+      "featuredImageUrl": "/assets/cpt/e7e0eaf20d3c3849.webp",
+      "updatedAt": "2026-12-09T16:50:35.586Z"
+    },
+    {
+      "id": "e97ec5a0-40da-4fa6-9fc4-90521064cc0b",
+      "title": "Commercial Microgrids",
+      "slug": "commercial-microgrids",
+      "url": "/services/commercial-microgrids",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Engineering-grade commercial microgrids that keep your facility powered, efficient, and independent from grid volatility.",
+      "featuredImageUrl": "/assets/cpt/7f85e874264efc21.webp",
+      "updatedAt": "2026-12-09T16:50:54.694Z"
+    },
+    {
+      "id": "2a9a43a7-93a3-42a3-aae3-e58734914352",
+      "title": "EV Charger Integration",
+      "slug": "ev-charger-integration",
+      "url": "/services/ev-charger-integration",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Seamless EV charger integration wired into your solar, battery, and panel infrastructure.",
+      "featuredImageUrl": "/assets/cpt/002be8a00151228f.webp",
+      "updatedAt": "2026-12-09T16:51:14.896Z"
+    },
+    {
+      "id": "067072dc-d3ec-4da0-949d-074ac832f568",
+      "title": "Solar Maintenance & Monitoring",
+      "slug": "solar-maintenance-and-monitoring",
+      "url": "/services/solar-maintenance-and-monitoring",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Protect the performance of your solar array with proactive care and real-time system intelligence.",
+      "featuredImageUrl": "/assets/cpt/4ce83ba4b7f4d8c1.webp",
+      "updatedAt": "2026-12-09T16:51:27.264Z"
+    }
+  ]
+}

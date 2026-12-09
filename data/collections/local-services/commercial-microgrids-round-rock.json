@@ -1,0 +1,310 @@
+{
+  "id": "401c64a0-894c-419f-8460-a552e8f5173f",
+  "title": "Commercial Microgrids in Round Rock",
+  "slug": "commercial-microgrids-round-rock",
+  "primaryKeyword": "commercial microgrids in round rock",
+  "categoryId": "bd8aba16-ef0e-49ab-a970-0bcc188b67f2",
+  "categoryName": "Commercial Microgrids",
+  "categorySlug": "commercial-microgrids",
+  "tags": [
+    "round-rock",
+    "commercial-microgrids"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment for Your Round Rock Facility",
+      "buttonLink": "/contact?service=Commercial%20Microgrids%20in%20Round%20Rock",
+      "buttonText": "Book a Site Assessment",
+      "description": "Get a no-cost engineering assessment and financial model for commercial microgrids in Round Rock. Our team will map your savings and resilience potential in one visit."
+    },
+    "faqs": [
+      {
+        "answer": "Most Round Rock commercial microgrid projects move from site assessment to commissioning in four to eight months, depending on system size, permitting timelines, and utility interconnection review.",
+        "question": "How long does a commercial microgrid project take in Round Rock?"
+      },
+      {
+        "answer": "It can. We design around your priorities: full-facility coverage is possible with sufficient storage, while many clients choose to island critical loads like refrigeration, IT, and production lines to optimize cost.",
+        "question": "Can a microgrid power my entire facility during an outage?"
+      },
+      {
+        "answer": "The federal Investment Tax Credit covers a significant share of solar and storage costs, and accelerated depreciation improves early-year returns. We model all applicable incentives in your project proposal.",
+        "question": "What incentives are available for commercial solar-plus-storage in Texas?"
+      },
+      {
+        "answer": "Yes. Solstice Grid Systems serves Round Rock and surrounding Central Texas communities, including Cedar Park and the greater Austin metro, with the same engineering and client care standards.",
+        "question": "Do you serve areas outside Round Rock?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Commercial%20Microgrids%20in%20Round%20Rock",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Commercial Microgrids in Round Rock",
+      "subheadline": "Solstice Grid Systems engineers commercial microgrids in Round Rock that keep facilities powered through outages and peak-rate windows. Solar, storage, and intelligent controls, built as one resilient system."
+    },
+    "slots": {
+      "internal_link_home": "Learn more about Solstice Grid Systems on our homepage at /",
+      "internal_link_contact": "Reach our team directly at /contact",
+      "internal_link_service": "Explore our full commercial microgrids capabilities at /services/commercial-microgrids",
+      "internal_link_cedar_park": "See our commercial microgrids serving Cedar Park at /local-services/commercial-microgrids-cedar-park",
+      "internal_link_round_rock": "View our Round Rock service area details at /service-areas/round-rock"
+    },
+    "excerpt": "Solstice Grid Systems engineers commercial microgrids in Round Rock that keep facilities powered through outages and peak-rate windows. Solar, storage, and inte",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment & Load Analysis",
+          "stepNumber": 1,
+          "description": "We visit your Round Rock facility, analyze 12 months of interval utility data, map critical loads, and define your resilience and savings targets."
+        },
+        {
+          "title": "Engineering & Interconnection",
+          "stepNumber": 2,
+          "description": "Our engineers design the solar, storage, and controller architecture, then manage all permitting and Austin Energy interconnection applications on your behalf."
+        },
+        {
+          "title": "Installation, Commissioning & Monitoring",
+          "stepNumber": 3,
+          "description": "Certified crews install and commission the system, verify islanding performance, and hand off live monitoring with ongoing dedicated client care."
+        }
+      ],
+      "headline": "How We Deliver Your Round Rock Microgrid"
+    },
+    "features": [
+      {
+        "title": "Custom Engineered Solar Arrays",
+        "description": "Architectural roof and carport-mounted solar designed around your building's structure, load profile, and aesthetic standards."
+      },
+      {
+        "title": "Whole-Facility Lithium Storage",
+        "description": "Lithium iron phosphate battery banks sized for peak shaving and full outage ride-through on your critical circuits."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Fleet and visitor EV charging woven into your microgrid with dynamic load management and solar-priority dispatch."
+      }
+    ],
+    "overview": [
+      "Round Rock businesses face rising demand charges, grid instability during Central Texas storm events, and growing pressure to meet sustainability commitments. Solstice Grid Systems designs commercial microgrids that combine custom solar arrays, lithium battery storage, and intelligent switching so facilities can operate independently when the utility grid falters.",
+      "Our methodology begins with a detailed load analysis and site assessment, mapping your critical circuits, consumption profiles, and roof or ground-mount potential. From there we engineer a solar-plus-storage architecture sized to your resilience targets and financial goals, with every interconnection handled to Austin Energy and ERCOT standards.",
+      "The measurable outcomes speak for themselves: reduced peak demand charges, uninterrupted operations during outages, predictable energy costs for a decade or more, and a hardened power asset that strengthens property value. Each Round Rock microgrid is commissioned, monitored, and supported by our dedicated local client care team."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Automatic outage protection",
+            "value": "24/7"
+          },
+          {
+            "label": "Typical demand charge reduction",
+            "value": "30-60%"
+          }
+        ],
+        "bullets": [
+          "Automatic islanding keeps critical loads live during ERCOT outages",
+          "Peak shaving reduces demand charges during 4-7pm rate windows",
+          "No fuel deliveries, exhaust, or generator maintenance contracts",
+          "Supports corporate ESG and sustainability reporting goals"
+        ],
+        "eyebrow": "Context & Problem",
+        "heading": "Why Round Rock Businesses Need Commercial Microgrids",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Round Rock's commercial corridor, from manufacturing floors to medical offices and retail centers, depends on continuous power. A single outage can halt production, spoil inventory, or interrupt patient care, while ERCOT grid strain during summer peaks drives demand charges that quietly inflate monthly operating budgets.",
+          "Traditional backup generators address outages but do nothing for energy costs, emissions, or fuel logistics. A commercial microgrid solves both problems at once, generating clean power on-site, storing it in lithium batteries, and islanding your facility automatically the moment grid quality degrades."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Solar array",
+              "Primary on-site generation",
+              "100 kW to 2+ MW"
+            ],
+            [
+              "Battery storage",
+              "Peak shaving and outage ride-through",
+              "200 kWh to 3 MWh"
+            ],
+            [
+              "Microgrid controller",
+              "Islanding and dispatch logic",
+              "Facility-wide"
+            ],
+            [
+              "EV integration",
+              "Managed fleet and visitor charging",
+              "Optional layer"
+            ]
+          ],
+          "headers": [
+            "Component",
+            "Function",
+            "Typical Scale"
+          ]
+        },
+        "bullets": [
+          "Lithium iron phosphate storage with 10-year performance warranties",
+          "Microgrid controller with remote monitoring and automated dispatch",
+          "EV charging integration with dynamic load management",
+          "Full permitting and utility interconnection management"
+        ],
+        "eyebrow": "Technical Scope",
+        "heading": "Microgrid Architecture and Execution Standards",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Solstice commercial microgrid is engineered around your facility's actual load profile. We pair high-efficiency solar arrays, architectural roof mounts or carport structures, with UL-listed lithium iron phosphate battery banks and a microgrid controller that manages solar dispatch, battery cycling, and seamless grid transition.",
+          "Our Round Rock installations follow verified interconnection standards, including rapid shutdown compliance, utility-approved transfer switching, and NEC 706 energy storage requirements. EV microgrid integration can be layered in, turning your fleet or visitor charging infrastructure into a managed, load-balanced asset."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical payback period",
+            "value": "5-8 yrs"
+          },
+          {
+            "label": "Solar production warranty",
+            "value": "25+ yrs"
+          },
+          {
+            "label": "Critical load coverage design",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "5-8 year typical payback before incentives",
+          "Federal ITC and accelerated depreciation eligibility",
+          "Zero-downtime transfer to islanded power",
+          "25+ year solar production warranty coverage"
+        ],
+        "eyebrow": "Deliverables & Results",
+        "heading": "Quantified Outcomes for Round Rock Facilities",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Commercial microgrid projects deliver returns across three dimensions: energy savings, resilience, and asset value. Round Rock clients typically see demand charge reductions of 30 to 60 percent, payback periods of five to eight years before incentives, and outage protection that eliminates downtime losses entirely.",
+          "Federal Investment Tax Credit eligibility, accelerated depreciation, and available storage adders can offset a substantial share of project cost. Our proposals include a full financial model so you can review projected savings, IRR, and resilience coverage before committing to construction."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "In-house engineering, no subcontracted design work",
+          "Dedicated client care from assessment through monitoring",
+          "Local experience with Central Texas permitting authorities",
+          "Transparent financial modeling before any commitment"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Choosing the Right Microgrid Partner in Round Rock",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all solar contractors can deliver a true microgrid. Look for a partner with in-house engineering, proven battery integration experience, and fluency in local utility interconnection requirements. Solstice Grid Systems handles design, permitting, construction, and long-term monitoring under one accountable team.",
+          "We also serve neighboring markets, and clients comparing options can review our commercial microgrids work in Cedar Park or explore our full commercial microgrids service line. Every engagement starts with a no-cost site assessment and a transparent engineering brief."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/cpt/7f85e874264efc21.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Commercial Microgrids Details",
+        "href": "/services/commercial-microgrids",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Round Rock",
+        "href": "/service-areas/round-rock",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Commercial Microgrids",
+      "href": "/services/commercial-microgrids"
+    },
+    "parentArea": {
+      "title": "Round Rock",
+      "href": "/service-areas/round-rock"
+    }
+  },
+  "featuredImageUrl": "/assets/cpt/7f85e874264efc21.webp",
+  "seoMetadata": {
+    "h1": "Commercial Microgrids in Round Rock",
+    "firstH2": "Explore Commercial Microgrids In Round Rock",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-e7d83c69.vercel.app/local-services/commercial-microgrids-round-rock",
+        "name": "Commercial Microgrids in Round Rock",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover commercial microgrids in round rock with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call today.",
+        "serviceType": "commercial microgrids in round rock"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a commercial microgrid project take in Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most Round Rock commercial microgrid projects move from site assessment to commissioning in four to eight months, depending on system size, permitting timelines, and utility interconnection review.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can a microgrid power my entire facility during an outage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It can. We design around your priorities: full-facility coverage is possible with sufficient storage, while many clients choose to island critical loads like refrigeration, IT, and production lines to optimize cost.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What incentives are available for commercial solar-plus-storage in Texas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The federal Investment Tax Credit covers a significant share of solar and storage costs, and accelerated depreciation improves early-year returns. We model all applicable incentives in your project proposal.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas outside Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Solstice Grid Systems serves Round Rock and surrounding Central Texas communities, including Cedar Park and the greater Austin metro, with the same engineering and client care standards.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-e7d83c69.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover commercial microgrids in round rock with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call today."
+      }
+    ],
+    "metaTitle": "Solstice: Commercial Microgrids In Round Rock (HQ) |...",
+    "keywordDensity": 1.75,
+    "primaryKeyword": "commercial microgrids in round rock",
+    "metaDescription": "Discover commercial microgrids in round rock with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T16:53:23.253Z"
+}
